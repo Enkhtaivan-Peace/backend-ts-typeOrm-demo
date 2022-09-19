@@ -1,19 +1,23 @@
-import express, { Express, Response, Request } from 'express'
+import express, { Express } from 'express'
 import dotenv from 'dotenv'
-import createHttpError from 'http-errors'
+import { Database } from './config/db'
+import { handleRoutes } from './handlers/routeHandler'
+import { handleErrors } from './handlers/errorHandler'
+import { handleRouteLogger } from './handlers/logHandler'
+import colors from 'colors'
+colors.enable()
 dotenv.config()
-
-const app:Express = express()
+const app: Express = express()
 const port = process.env.PORT
 
-app.get('/', (req: Request, res: Response) => {
-  res.send('express + Typescript server')
-})
+const instanceDb = new Database()
 
-app.use(() => {
-  throw createHttpError(404, 'Route not found')
-})
+handleRouteLogger(app)
+handleRoutes(app)
+handleErrors(app)
 
-app.listen(port, () => {
-  console.log(`${port}: порт дээр сервэр аслаа ...`)
-})
+if (instanceDb) {
+  app.listen(port, () => {
+    console.log(`${port}: порт дээр сервэр аслаа ...`.rainbow)
+  })
+}
