@@ -15,5 +15,32 @@
         "@typescript-eslint"
     ],
     "rules": {
+        "indent": ["error", 4],
+        "semi": ["error", "never"],
+        "quotes": ["error", "single"],
+        "space-in-parens": ["error", "never"],
+        "array-callback-return": ["error", { "allowImplicit": true, "checkForEach": true }],
+        "constructor-super": "error",
+        
+        "no-trailing-spaces": ["error", { "skipBlankLines": true }],
+        "getter-return": "error",
+        "no-compare-neg-zero": "error",
+        "no-constructor-return": "error",
+        "no-dupe-args": "error",
+        "no-cond-assign": ["error", "always"],
+        "no-unused-vars": "error",
+        "no-unsafe-optional-chaining": "error",
+        "no-use-before-define": "error",
+        "no-setter-return": "error",
+        "no-template-curly-in-string":"error",
+        "no-unexpected-multiline": "error",
+
+        "arrow-body-style": ["error", "always"],
+        "block-scoped-var": "error",
+        "camelcase": "error",
+        // "capitalized-comments": ["error"],
+        "class-methods-use-this": "error",
+        "eqeqeq": ["error", "always"],
+        "no-extra-semi": "error"
     }
 }

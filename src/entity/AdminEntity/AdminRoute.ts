@@ -1,8 +1,8 @@
-import { Router } from 'express';
-import { getAllAdmins } from './AdminController';
+import { Router } from 'express'
+import { getAllAdmins } from './AdminController'
 
-const router = Router();
+const router = Router()
 
-router.get('/', getAllAdmins);
+router.get('/', getAllAdmins)
 
-export default router;
+export default router

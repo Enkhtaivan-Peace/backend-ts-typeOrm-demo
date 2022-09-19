@@ -1,4 +1,4 @@
-import { AppDataSource } from '../config/data-source';
+import { AppDataSource } from '../config/data-source'
 
 // AppDataSource.initialize().then(async () => {
 
@@ -19,15 +19,14 @@ import { AppDataSource } from '../config/data-source';
 // }).catch(error => console.log(error))
 
 export class Database {
-  constructor() {
-    AppDataSource.initialize()
-      .then(() => {
-        console.log('Mysql Database - тай холбогдлоо.');
-        return true;
-      })
-      .catch(error => {
-        console.log(error);
-        return false;
-      });
-  }
+    constructor () {
+        AppDataSource.initialize()
+            .then(() => {
+                return true
+            })
+            .catch(error => {
+                console.log(error)
+                return false
+            })
+    }
 }

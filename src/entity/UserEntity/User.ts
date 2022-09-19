@@ -1,19 +1,19 @@
-import { Entity, PrimaryGeneratedColumn, Column } from 'typeorm';
+import { Entity, PrimaryGeneratedColumn, Column } from 'typeorm'
 
 @Entity()
 export class User {
   @PrimaryGeneratedColumn()
-  id: number;
+      id: number
 
   @Column()
-  name: string;
+      name: string
 
   @Column()
-  email: string;
+      email: string
 
   @Column()
-  phoneNumber: number;
+      phoneNumber: number
 
   @Column()
-  role: string;
+      role: string
 }
