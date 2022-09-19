@@ -1,7 +1,7 @@
-import 'reflect-metadata'
-import { DataSource } from 'typeorm'
-import { User } from '../entity/UserEntity/User'
-import { Admin } from '../entity/AdminEntity/Admin'
+import 'reflect-metadata';
+import { DataSource } from 'typeorm';
+import { User } from '../entity/UserEntity/User';
+import { Admin } from '../entity/AdminEntity/Admin';
 export const AppDataSource = new DataSource({
   type: 'mysql',
   host: 'localhost',
@@ -13,5 +13,5 @@ export const AppDataSource = new DataSource({
   logging: false,
   entities: [User, Admin],
   migrations: [],
-  subscribers: []
-})
+  subscribers: [],
+});
