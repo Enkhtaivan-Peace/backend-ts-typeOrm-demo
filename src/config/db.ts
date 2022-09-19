@@ -1,5 +1,5 @@
-import { AppDataSource } from "../config/data-source"
-import { User } from "../entity/User"
+import { AppDataSource } from '../config/data-source'
+import { User } from '../entity/User'
 
 // AppDataSource.initialize().then(async () => {
 
@@ -20,9 +20,9 @@ import { User } from "../entity/User"
 // }).catch(error => console.log(error))
 
 export class Database {
-    constructor(){
-        AppDataSource.initialize().then( () => {
-            console.log( 'Database - тай холбогдлоо.' );
-        }).catch(error => console.log(error));
-    }
+  constructor () {
+    AppDataSource.initialize().then(() => {
+      console.log('Database - тай холбогдлоо.')
+    }).catch(error => console.log(error))
+  }
 }
